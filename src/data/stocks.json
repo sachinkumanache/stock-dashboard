@@ -1,0 +1,62 @@
+[
+  {
+    "company": "Reliance Industries",
+    "symbol": "RELIANCE",
+    "price": 2475.60,
+    "change": -0.45,
+    "volume": 5234000,
+    "dayHigh": 2510.40,
+    "dayLow": 2460.10,
+    "week52High": 2765.00,
+    "week52Low": 2180.50,
+    "marketCap": "16.8T"
+  },
+  {
+    "company": "Tata Consultancy Services",
+    "symbol": "TCS",
+    "price": 3542.10,
+    "change": 1.20,
+    "volume": 2103000,
+    "dayHigh": 3580.00,
+    "dayLow": 3505.25,
+    "week52High": 3920.00,
+    "week52Low": 3020.50,
+    "marketCap": "13.4T"
+  },
+  {
+    "company": "Infosys Ltd",
+    "symbol": "INFY",
+    "price": 1485.35,
+    "change": 0.85,
+    "volume": 3278000,
+    "dayHigh": 1504.20,
+    "dayLow": 1470.10,
+    "week52High": 1690.75,
+    "week52Low": 1215.50,
+    "marketCap": "6.2T"
+  },
+  {
+    "company": "HDFC Bank",
+    "symbol": "HDFCBANK",
+    "price": 1680.80,
+    "change": -0.25,
+    "volume": 4187000,
+    "dayHigh": 1702.40,
+    "dayLow": 1672.10,
+    "week52High": 1755.60,
+    "week52Low": 1405.40,
+    "marketCap": "12.1T"
+  },
+  {
+    "company": "Asian Paints Ltd",
+    "symbol": "ASIANPAINT",
+    "price": 3120.55,
+    "change": 1.05,
+    "volume": 1325000,
+    "dayHigh": 3155.75,
+    "dayLow": 3091.20,
+    "week52High": 3450.40,
+    "week52Low": 2680.50,
+    "marketCap": "3.0T"
+  }
+]
