@@ -1,16 +1,124 @@
-# React + Vite
+# StockDash – Stock Market Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive stock market dashboard built with React and Vite.  
+It displays NIFTY50 stock data, lets users search stocks, view key metrics, switch between dark/light themes, and open detailed stock information with a mini price chart.
 
-Currently, two official plugins are available:
+Live Demo:  
+https://preeminent-cajeta-3f42a0.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+GitHub Repository:  
+https://github.com/sachinkumanache/stock-dashboard
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⭐ Features
 
-## Expanding the ESLint configuration
+### **1. Dashboard Overview**
+- Displays key stock statistics such as  
+  - Total Volume  
+  - Top Gainer  
+  - Top Loser  
+- Fully responsive metrics cards.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### **2. Search Functionality**
+- Search stocks by **company name** or **symbol**.
+- Real-time filtering.
+
+### **3. Interactive Stock Table**
+- Clean table showing:
+  - Company  
+  - Symbol  
+  - Price  
+  - Change %  
+  - Volume  
+- Click any row to open stock details.
+
+### **4. Stock Details Page**
+- Shows:
+  - Current price  
+  - Day High / Day Low  
+  - 52-Week High / Low  
+  - Market Cap  
+  - Volume  
+- Includes a **7-day mini price trend chart** (Recharts).
+
+### **5. Dark / Light Mode**
+- Theme handled using **React Context API**.
+- Smooth toggle and persistent styling.
+
+### **6. Mobile Responsive**
+- Fully optimized for:
+  - Mobile phones  
+  - Tablets  
+  - Desktop  
+- Hamburger menu with auto-close on navigation.
+
+---
+
+## 📸 Screenshots
+
+### **Dashboard – Desktop View**
+<img width="1920" height="1080" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/44b2610a-dcc5-4b18-9436-837f5623f27d" />
+
+
+### **Stock Details – Desktop View**
+<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/276462c1-a2eb-4ab5-8f9c-ae521570a816" />
+
+
+### **Dashboard – Mobile View**
+
+<img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/66fa5fb5-7113-4fe2-8465-25f4262b7154" />
+
+### **Stock Details – Mobile View**
+
+<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/875e1224-3e61-4be9-ba94-0bf74be2a8f6" />
+
+
+---
+
+## 🛠️ Tech Stack
+
+- **React.js**
+- **Vite**
+- **React Router**
+- **Context API** (Theme handling)
+- **CSS (Custom responsive styling)**
+
+---
+## 📂 Folder Structure
+```  
+stock-dashboard/
+│
+├── public/
+│
+├── src/
+│ ├── assets/
+│ │
+│ ├── components/
+│ │ ├── Navbar.jsx
+│ │ ├── SearchBar.jsx
+│ │ ├── StockCard.jsx
+│ │ └── StockTable.jsx
+│ │
+│ ├── context/
+│ │ └── ThemeContext.jsx
+│ │
+│ ├── data/
+│ │ └── stocks.json
+│ │
+│ ├── pages/
+│ │ ├── Dashboard.jsx
+│ │ ├── StockDetails.jsx
+│ │ └── About.jsx
+│ │
+│ ├── App.jsx
+│ ├── App.css
+│ ├── index.css
+│ └── main.jsx
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
